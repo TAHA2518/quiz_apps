@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Page Layout */
+.all {
+  min-height: 100vh; 
+  width: 100%;
+  padding: 30px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298); 
+  color: #fff;
+}
+
+/* Main Heading */
+.all > .head > h1 {
+  font-size: 70px;
+  text-align: center;
+  color: #89f7fe; /* bright cyan-blue matching background */
+  font-family: "Impact", Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-style: italic;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+
+/* Labels and Questions */
+.all > .page > label {
+  font-size: 28px;
+  border-radius: 20px;
+  display: block;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 15px 0;
+  transition: 0.3s;
+  color: #ffffff;
+}
+
+.all > .page > label:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+  cursor: pointer;
+}
+
+/* Timer Section */
+.all > .page > .times > h4 {
+  font-size: 35px;
+  text-align: center;
+  margin-top: 20px;
+  color: #89f7fe; 
+  letter-spacing: 1px;
+}
+
+/* Bitcount Heading Style (if nested) */
+.bitcount > .all > .head > h1 {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-style: italic;
+  font-variation-settings: "slnt" 0, "CRSV" 0.5, "ELSH" 0, "ELXP" 0;
+}
